@@ -49,7 +49,7 @@ In this section you'll login to the User Bastion and set up a new password.
 #### 1. Login to AWS
 [[images/sign-in.png]]
 
-You can login to AWS using the URL: https://cru-users.signin.aws.amazon.com/console
+You can login to AWS using the URL: https://cru-users.signin.aws.amazon.com/console?region=us-east-1
 
 Enter the Username and Password provided in the One Time Secret and click **Sign In**. The **Account ID** should be pre-populated, but if it isn't, use `cru-users` as the value.
 
@@ -109,7 +109,7 @@ You can Sign Out by clicking on your Username in the top right, then **Sign Out*
 #### 7. Sign In
 [[images/sign-in.png]]
 
-You can login to AWS using the URL: https://cru-users.signin.aws.amazon.com/console
+You can login to AWS using the URL: https://cru-users.signin.aws.amazon.com/console?region=us-east-1
 
 Enter your Username and Password (the new one you setup in [Login to the User Bastion](#login-to-the-user-bastion)) and click **Sign In**.
 
